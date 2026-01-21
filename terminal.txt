@@ -1,0 +1,723 @@
+oleg@Noutbuk-Oleg TelcoCustomerChurn % pip install pandas
+zsh: command not found: pip
+oleg@Noutbuk-Oleg TelcoCustomerChurn % source .venv/bin/activate
+source: no such file or directory: .venv/bin/activate
+oleg@Noutbuk-Oleg TelcoCustomerChurn % pip install pandas
+zsh: command not found: pip
+oleg@Noutbuk-Oleg TelcoCustomerChurn % pip install pandas numpy matplotlib seaborn
+zsh: command not found: pip
+oleg@Noutbuk-Oleg TelcoCustomerChurn % source .venv/bin/activate
+source: no such file or directory: .venv/bin/activate
+oleg@Noutbuk-Oleg TelcoCustomerChurn % python3 -m venv .venv
+oleg@Noutbuk-Oleg TelcoCustomerChurn % source .venv/bin/activate
+(.venv) oleg@Noutbuk-Oleg TelcoCustomerChurn % pip install pandas
+Collecting pandas
+  Downloading pandas-2.3.3-cp314-cp314-macosx_11_0_arm64.whl.metadata (91 kB)
+Collecting numpy>=1.26.0 (from pandas)
+  Downloading numpy-2.4.0-cp314-cp314-macosx_14_0_arm64.whl.metadata (6.6 kB)
+Collecting python-dateutil>=2.8.2 (from pandas)
+  Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+Collecting pytz>=2020.1 (from pandas)
+  Downloading pytz-2025.2-py2.py3-none-any.whl.metadata (22 kB)
+Collecting tzdata>=2022.7 (from pandas)
+  Downloading tzdata-2025.3-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting six>=1.5 (from python-dateutil>=2.8.2->pandas)
+  Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Downloading pandas-2.3.3-cp314-cp314-macosx_11_0_arm64.whl (10.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.8/10.8 MB 6.4 MB/s  0:00:01
+Downloading numpy-2.4.0-cp314-cp314-macosx_14_0_arm64.whl (5.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.2/5.2 MB 9.4 MB/s  0:00:00
+Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Downloading pytz-2025.2-py2.py3-none-any.whl (509 kB)
+Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Downloading tzdata-2025.3-py2.py3-none-any.whl (348 kB)
+Installing collected packages: pytz, tzdata, six, numpy, python-dateutil, pandas
+Successfully installed numpy-2.4.0 pandas-2.3.3 python-dateutil-2.9.0.post0 pytz-2025.2 six-1.17.0 tzdata-2025.3
+(.venv) oleg@Noutbuk-Oleg TelcoCustomerChurn % python3 -m pip install numpy matplotlib seaborn
+Requirement already satisfied: numpy in ./.venv/lib/python3.14/site-packages (2.4.0)
+Collecting matplotlib
+  Downloading matplotlib-3.10.8-cp314-cp314-macosx_11_0_arm64.whl.metadata (52 kB)
+Collecting seaborn
+  Downloading seaborn-0.13.2-py3-none-any.whl.metadata (5.4 kB)
+Collecting contourpy>=1.0.1 (from matplotlib)
+  Downloading contourpy-1.3.3-cp314-cp314-macosx_11_0_arm64.whl.metadata (5.5 kB)
+Collecting cycler>=0.10 (from matplotlib)
+  Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.22.0 (from matplotlib)
+  Downloading fonttools-4.61.1-cp314-cp314-macosx_10_15_universal2.whl.metadata (114 kB)
+Collecting kiwisolver>=1.3.1 (from matplotlib)
+  Downloading kiwisolver-1.4.9-cp314-cp314-macosx_11_0_arm64.whl.metadata (6.3 kB)
+Collecting packaging>=20.0 (from matplotlib)
+  Using cached packaging-25.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting pillow>=8 (from matplotlib)
+  Downloading pillow-12.1.0-cp314-cp314-macosx_11_0_arm64.whl.metadata (8.8 kB)
+Collecting pyparsing>=3 (from matplotlib)
+  Downloading pyparsing-3.3.1-py3-none-any.whl.metadata (5.6 kB)
+Requirement already satisfied: python-dateutil>=2.7 in ./.venv/lib/python3.14/site-packages (from matplotlib) (2.9.0.post0)
+Requirement already satisfied: pandas>=1.2 in ./.venv/lib/python3.14/site-packages (from seaborn) (2.3.3)
+Requirement already satisfied: pytz>=2020.1 in ./.venv/lib/python3.14/site-packages (from pandas>=1.2->seaborn) (2025.2)
+Requirement already satisfied: tzdata>=2022.7 in ./.venv/lib/python3.14/site-packages (from pandas>=1.2->seaborn) (2025.3)
+Requirement already satisfied: six>=1.5 in ./.venv/lib/python3.14/site-packages (from python-dateutil>=2.7->matplotlib) (1.17.0)
+Downloading matplotlib-3.10.8-cp314-cp314-macosx_11_0_arm64.whl (8.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.2/8.2 MB 7.0 MB/s  0:00:01
+Downloading seaborn-0.13.2-py3-none-any.whl (294 kB)
+Downloading contourpy-1.3.3-cp314-cp314-macosx_11_0_arm64.whl (273 kB)
+Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading fonttools-4.61.1-cp314-cp314-macosx_10_15_universal2.whl (2.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.8/2.8 MB 9.5 MB/s  0:00:00
+Downloading kiwisolver-1.4.9-cp314-cp314-macosx_11_0_arm64.whl (64 kB)
+Using cached packaging-25.0-py3-none-any.whl (66 kB)
+Downloading pillow-12.1.0-cp314-cp314-macosx_11_0_arm64.whl (4.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.7/4.7 MB 9.4 MB/s  0:00:00
+Downloading pyparsing-3.3.1-py3-none-any.whl (121 kB)
+Installing collected packages: pyparsing, pillow, packaging, kiwisolver, fonttools, cycler, contourpy, matplotlib, seaborn
+Successfully installed contourpy-1.3.3 cycler-0.12.1 fonttools-4.61.1 kiwisolver-1.4.9 matplotlib-3.10.8 packaging-25.0 pillow-12.1.0 pyparsing-3.3.1 seaborn-0.13.2
+(.venv) oleg@Noutbuk-Oleg TelcoCustomerChurn % python 01_load_data.py
+
+
+
+Shape: (7043, 21)
+
+Info:
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 7043 entries, 0 to 7042
+Data columns (total 21 columns):
+ #   Column            Non-Null Count  Dtype
+---  ------            --------------  -----
+ 0   customerID        7043 non-null   object
+ 1   gender            7043 non-null   object
+ 2   SeniorCitizen     7043 non-null   int64
+ 3   Partner           7043 non-null   object
+ 4   Dependents        7043 non-null   object
+ 5   tenure            7043 non-null   int64
+ 6   PhoneService      7043 non-null   object
+ 7   MultipleLines     7043 non-null   object
+ 8   InternetService   7043 non-null   object
+ 9   OnlineSecurity    7043 non-null   object
+ 10  OnlineBackup      7043 non-null   object
+ 11  DeviceProtection  7043 non-null   object
+ 12  TechSupport       7043 non-null   object
+ 13  StreamingTV       7043 non-null   object
+ 14  StreamingMovies   7043 non-null   object
+ 15  Contract          7043 non-null   object
+ 16  PaperlessBilling  7043 non-null   object
+ 17  PaymentMethod     7043 non-null   object
+ 18  MonthlyCharges    7043 non-null   float64
+ 19  TotalCharges      7043 non-null   object
+ 20  Churn             7043 non-null   object
+dtypes: float64(1), int64(2), object(18)
+memory usage: 1.1+ MB
+None
+
+Churn distribution:
+Churn
+No     5174
+Yes    1869
+Name: count, dtype: int64
+(.venv) oleg@Noutbuk-Oleg TelcoCustomerChurn %
+(.venv) oleg@Noutbuk-Oleg TelcoCustomerChurn %
+(.venv) oleg@Noutbuk-Oleg TelcoCustomerChurn %
+(.venv) oleg@Noutbuk-Oleg TelcoCustomerChurn % python
+Python 3.14.2 (main, Dec  5 2025, 16:49:16) [Clang 17.0.0 (clang-1700.4.4.1)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> df.isnull().sum()
+Traceback (most recent call last):
+  File "<python-input-0>", line 1, in <module>
+    df.isnull().sum()
+    ^^
+NameError: name 'df' is not defined
+>>> import pandas as pd
+>>> df = pd.read_csv("WA_Fn-UseC_-Telco-Customer-Churn.csv")
+>>> df.isnull().sum()
+customerID          0
+gender              0
+SeniorCitizen       0
+Partner             0
+Dependents          0
+tenure              0
+PhoneService        0
+MultipleLines       0
+InternetService     0
+OnlineSecurity      0
+OnlineBackup        0
+DeviceProtection    0
+TechSupport         0
+StreamingTV         0
+StreamingMovies     0
+Contract            0
+PaperlessBilling    0
+PaymentMethod       0
+MonthlyCharges      0
+TotalCharges        0
+Churn               0
+dtype: int64
+>>> (df["TotalCharges"] == " ").sum()
+np.int64(11)
+>>> import numpy as np
+>>> df["TotalCharges"] = df["TotalCharges"].replace(" ", np.nan)
+>>> df["TotalCharges"].isna().sum()
+np.int64(11)
+>>> df["TotalCharges"] = df["TotalCharges"].astype(float)
+>>> df.info()
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 7043 entries, 0 to 7042
+Data columns (total 21 columns):
+ #   Column            Non-Null Count  Dtype
+---  ------            --------------  -----
+ 0   customerID        7043 non-null   object
+ 1   gender            7043 non-null   object
+ 2   SeniorCitizen     7043 non-null   int64
+ 3   Partner           7043 non-null   object
+ 4   Dependents        7043 non-null   object
+ 5   tenure            7043 non-null   int64
+ 6   PhoneService      7043 non-null   object
+ 7   MultipleLines     7043 non-null   object
+ 8   InternetService   7043 non-null   object
+ 9   OnlineSecurity    7043 non-null   object
+ 10  OnlineBackup      7043 non-null   object
+ 11  DeviceProtection  7043 non-null   object
+ 12  TechSupport       7043 non-null   object
+ 13  StreamingTV       7043 non-null   object
+ 14  StreamingMovies   7043 non-null   object
+ 15  Contract          7043 non-null   object
+ 16  PaperlessBilling  7043 non-null   object
+ 17  PaymentMethod     7043 non-null   object
+ 18  MonthlyCharges    7043 non-null   float64
+ 19  TotalCharges      7032 non-null   float64
+ 20  Churn             7043 non-null   object
+dtypes: float64(2), int64(2), object(17)
+memory usage: 1.1+ MB
+>>> df = df.dropna(subset=["TotalCharges"])
+>>> df.shape
+... df["TotalCharges"].isna().sum()
+...
+np.int64(0)
+>>> df["Churn"].value_counts(normalize=True)
+Churn
+No     0.734215
+Yes    0.265785
+Name: proportion, dtype: float64
+>>> df["Churn_binary"] = df["Churn"].map({"No": 0, "Yes": 1})
+>>> df.groupby("Churn")["tenure"].mean()
+Churn
+No     37.650010
+Yes    17.979133
+Name: tenure, dtype: float64
+>>> import seaborn as sns
+... import matplotlib.pyplot as plt
+...
+... sns.boxplot(x="Churn", y="tenure", data=df)
+... plt.title("Tenure vs Churn")
+... plt.show()
+...
+
+
+>>>
+>>>
+>>> df.groupby("Churn")["MonthlyCharges"].mean()
+Churn
+No     61.307408
+Yes    74.441332
+Name: MonthlyCharges, dtype: float64
+>>> sns.boxplot(x="Churn", y="MonthlyCharges", data=df)
+... plt.title("Monthly Charges vs Churn")
+... plt.show()
+...
+>>> df.groupby("Churn")["tenure"].mean()
+... df.groupby("Churn")["MonthlyCharges"].mean()
+...
+Churn
+No     61.307408
+Yes    74.441332
+Name: MonthlyCharges, dtype: float64
+>>> df.groupby("Contract")["Churn_binary"].mean().sort_values(ascending=False)
+Contract
+Month-to-month    0.427097
+One year          0.112772
+Two year          0.028487
+Name: Churn_binary, dtype: float64
+>>> sns.barplot(x="Contract", y="Churn_binary", data=df)
+... plt.title("Churn rate by Contract type")
+... plt.ylabel("Churn rate")
+... plt.show()
+...
+>>> df.groupby("InternetService")["Churn_binary"].mean().sort_values(ascending=False)
+InternetService
+Fiber optic    0.418928
+DSL            0.189983
+No             0.074342
+Name: Churn_binary, dtype: float64
+>>> sns.barplot(x="InternetService", y="Churn_binary", data=df)
+... plt.title("Churn rate by Internet Service")
+... plt.ylabel("Churn rate")
+... plt.show()
+...
+>>> df.groupby("PaymentMethod")["Churn_binary"].mean().sort_values(ascending=False)
+PaymentMethod
+Electronic check             0.452854
+Mailed check                 0.192020
+Bank transfer (automatic)    0.167315
+Credit card (automatic)      0.152531
+Name: Churn_binary, dtype: float64
+>>> sns.barplot(x="PaymentMethod", y="Churn_binary", data=df)
+... plt.xticks(rotation=45)
+... plt.title("Churn rate by Payment Method")
+... plt.ylabel("Churn rate")
+... plt.show()
+...
+>>> df["Churn"] = df["Churn"].map({"No": 0, "Yes": 1})
+>>> df["Churn"].value_counts()
+Churn
+0    5163
+1    1869
+Name: count, dtype: int64
+>>> df = df.drop(columns=["customerID"])
+>>> df.dtypes
+gender               object
+SeniorCitizen         int64
+Partner              object
+Dependents           object
+tenure                int64
+PhoneService         object
+MultipleLines        object
+InternetService      object
+OnlineSecurity       object
+OnlineBackup         object
+DeviceProtection     object
+TechSupport          object
+StreamingTV          object
+StreamingMovies      object
+Contract             object
+PaperlessBilling     object
+PaymentMethod        object
+MonthlyCharges      float64
+TotalCharges        float64
+Churn                 int64
+Churn_binary          int64
+dtype: object
+>>> df_encoded = pd.get_dummies(df, drop_first=True)
+>>> df_encoded.shape
+(7032, 32)
+>>> X = df_encoded.drop(columns=["Churn"])
+... y = df_encoded["Churn"]
+...
+>>> from sklearn.model_selection import train_test_split
+...
+... X_train, X_test, y_train, y_test = train_test_split(
+...     X, y,
+...     test_size=0.2,
+...     random_state=42,
+...     stratify=y
+... )
+...
+Traceback (most recent call last):
+  File "<python-input-34>", line 1, in <module>
+    from sklearn.model_selection import train_test_split
+ModuleNotFoundError: No module named 'sklearn'
+>>> !pip install scikit-learn
+  File "<python-input-35>", line 1
+    !pip install scikit-learn
+    ^
+SyntaxError: invalid syntax
+>>> pip install scikit-learn
+  File "<python-input-36>", line 1
+    pip install scikit-learn
+        ^^^^^^^
+SyntaxError: invalid syntax
+>>> python
+Traceback (most recent call last):
+  File "<python-input-37>", line 1, in <module>
+    python
+NameError: name 'python' is not defined
+>>> exit()
+(.venv) oleg@Noutbuk-Oleg TelcoCustomerChurn % pip install scikit-learn
+Collecting scikit-learn
+  Downloading scikit_learn-1.8.0-cp314-cp314-macosx_12_0_arm64.whl.metadata (11 kB)
+Requirement already satisfied: numpy>=1.24.1 in ./.venv/lib/python3.14/site-packages (from scikit-learn) (2.4.0)
+Collecting scipy>=1.10.0 (from scikit-learn)
+  Downloading scipy-1.16.3-cp314-cp314-macosx_14_0_arm64.whl.metadata (62 kB)
+Collecting joblib>=1.3.0 (from scikit-learn)
+  Downloading joblib-1.5.3-py3-none-any.whl.metadata (5.5 kB)
+Collecting threadpoolctl>=3.2.0 (from scikit-learn)
+  Downloading threadpoolctl-3.6.0-py3-none-any.whl.metadata (13 kB)
+Downloading scikit_learn-1.8.0-cp314-cp314-macosx_12_0_arm64.whl (8.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.1/8.1 MB 5.9 MB/s  0:00:01
+Downloading joblib-1.5.3-py3-none-any.whl (309 kB)
+Downloading scipy-1.16.3-cp314-cp314-macosx_14_0_arm64.whl (20.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 20.9/20.9 MB 9.2 MB/s  0:00:02
+Downloading threadpoolctl-3.6.0-py3-none-any.whl (18 kB)
+Installing collected packages: threadpoolctl, scipy, joblib, scikit-learn
+Successfully installed joblib-1.5.3 scikit-learn-1.8.0 scipy-1.16.3 threadpoolctl-3.6.0
+(.venv) oleg@Noutbuk-Oleg TelcoCustomerChurn % python
+Python 3.14.2 (main, Dec  5 2025, 16:49:16) [Clang 17.0.0 (clang-1700.4.4.1)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> from sklearn.model_selection import train_test_split
+...
+... X_train, X_test, y_train, y_test = train_test_split(
+...     X, y,
+...     test_size=0.2,
+...     random_state=42,
+...     stratify=y
+... )
+...
+
+Traceback (most recent call last):
+  File "<python-input-0>", line 4, in <module>
+    X, y,
+    ^
+NameError: name 'X' is not defined
+>>>
+>>> import pandas as pd
+... import numpy as np
+...
+>>> df = pd.read_csv("WA_Fn-UseC_-Telco-Customer-Churn.csv")
+>>> df["TotalCharges"] = df["TotalCharges"].replace(" ", np.nan)
+... df["TotalCharges"] = df["TotalCharges"].astype(float)
+... df = df.dropna(subset=["TotalCharges"])
+...
+>>>
+>>> df["Churn"] = df["Churn"].map({"No": 0, "Yes": 1})
+>>> df = df.drop(columns=["customerID"])
+>>> df_encoded = pd.get_dummies(df, drop_first=True)
+>>> X = df_encoded.drop(columns=["Churn"])
+... y = df_encoded["Churn"]
+...
+>>> from sklearn.model_selection import train_test_split
+...
+... X_train, X_test, y_train, y_test = train_test_split(
+...     X, y,
+...     test_size=0.2,
+...     random_state=42,
+...     stratify=y
+... )
+...
+>>> from sklearn.preprocessing import StandardScaler
+...
+... scaler = StandardScaler()
+...
+... num_features = ["tenure", "MonthlyCharges", "TotalCharges"]
+...
+... X_train[num_features] = scaler.fit_transform(X_train[num_features])
+... X_test[num_features] = scaler.transform(X_test[num_features])
+...
+>>> X_train.shape
+(5625, 30)
+>>> X_test.shape
+(1407, 30)
+>>> import numpy as np
+...
+... n_features = X_train.shape[1]
+...
+... w = np.zeros(n_features)
+... b = 0.0
+...
+>>> def sigmoid(z):
+...     return 1 / (1 + np.exp(-z))
+...
+>>> sigmoid(0)    # ≈ 0.5
+... sigmoid(10)   # ≈ 1
+... sigmoid(-10)  # ≈ 0
+...
+np.float64(4.5397868702434395e-05)
+>>> sigmoid(0)
+np.float64(0.5)
+>>> sigmoid(10)
+np.float64(0.9999546021312976)
+>>> sigmoid(-10)
+np.float64(4.5397868702434395e-05)
+>>> def predict_proba(X, w, b):
+...     z = np.dot(X, w) + b
+...     return sigmoid(z)
+...
+>>> y_hat = predict_proba(X_train.values, w, b)
+AttributeError: 'float' object has no attribute 'exp'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<python-input-21>", line 1, in <module>
+    y_hat = predict_proba(X_train.values, w, b)
+  File "<python-input-20>", line 3, in predict_proba
+    return sigmoid(z)
+  File "<python-input-15>", line 2, in sigmoid
+    return 1 / (1 + np.exp(-z))
+                    ~~~~~~^^^^
+TypeError: loop of ufunc does not support argument 0 of type float which has no callable exp method
+>>> X_train.values.dtype
+dtype('O')
+>>> X_train.dtypes.value_counts()
+bool       26
+float64     3
+int64       1
+Name: count, dtype: int64
+>>> X_train_np = X_train.astype(np.float64).to_numpy()
+... X_test_np  = X_test.astype(np.float64).to_numpy()
+...
+... y_train_np = y_train.to_numpy().astype(np.float64)
+... y_test_np  = y_test.to_numpy().astype(np.float64)
+...
+>>> X_train_np.dtype, X_train_np.shape
+(dtype('float64'), (5625, 30))
+>>>
+... w = np.zeros(n_features, dtype=np.float64)
+... b = 0.0
+...
+... def sigmoid(z):
+...     return 1 / (1 + np.exp(-z))
+...
+... def predict_proba(X, w, b):
+...     return sigmoid(X @ w + b)
+...
+... y_hat = predict_proba(X_train_np, w, b)
+... y_hat[:10]
+...
+array([0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5])
+>>> def binary_cross_entropy(y, y_hat, eps=1e-15):
+...     y_hat = np.clip(y_hat, eps, 1 - eps)
+...     return -np.mean(y * np.log(y_hat) + (1 - y) * np.log(1 - y_hat))
+...
+>>> loss0 = binary_cross_entropy(y_train_np, y_hat)
+... loss0
+...
+np.float64(0.6931471805599454)
+>>> def compute_gradients(X, y, y_hat):
+...     n = X.shape[0]
+...     error = (y_hat - y)              # (n,)
+...     dw = (X.T @ error) / n           # (features,)
+...     db = np.sum(error) / n
+...     return dw, db
+...
+>>> def gradient_step(w, b, dw, db, lr):
+...     w = w - lr * dw
+...     b = b - lr * db
+...     return w, b
+...
+>>>
+
+
+
+
+
+... # 1) градієнти
+... dw, db = compute_gradients(X_train_np, y_train_np, y_hat0)
+...
+... # 2) один крок оновлення
+... w1, b1 = gradient_step(w, b, dw, db, lr)
+...
+... # 3) нові прогнози і loss
+... y_hat1 = predict_proba(X_train_np, w1, b1)
+... loss1 = binary_cross_entropy(y_train_np, y_hat1)
+...
+... loss0, loss1
+...
+(np.float64(0.6931471805599454), np.float64(0.6603992458519392))
+>>>
+
+
+
+
+
+
+
+...         loss = binary_cross_entropy(y, y_hat)
+...         losses.append(loss)
+...
+...         dw, db = compute_gradients(X, y, y_hat)
+...         w, b = gradient_step(w, b, dw, db, lr)
+...
+...         # лог кожні 50 епох
+...         if (epoch + 1) % 50 == 0:
+...             print(f"Epoch {epoch+1}/{epochs} | loss={loss:.4f}")
+...
+...     return w, b, losses
+...
+>>> w_tr, b_tr, losses = train_logreg(X_train_np, y_train_np, lr=0.1, epochs=300)
+Epoch 50/300 | loss=0.4536
+Epoch 100/300 | loss=0.4342
+Epoch 150/300 | loss=0.4279
+Epoch 200/300 | loss=0.4247
+Epoch 250/300 | loss=0.4227
+Epoch 300/300 | loss=0.4213
+>>> def predict_class(X, w, b, threshold=0.5):
+...     proba = predict_proba(X, w, b)
+...     return (proba >= threshold).astype(int), proba
+...
+>>>
+
+
+...     fp = np.sum((y_true == 0) & (y_pred == 1))
+...     fn = np.sum((y_true == 1) & (y_pred == 0))
+...     return tp, tn, fp, fn
+...
+... def precision_recall_f1(y_true, y_pred):
+...     tp, tn, fp, fn = confusion_matrix_binary(y_true, y_pred)
+...     precision = tp / (tp + fp + 1e-15)
+...     recall    = tp / (tp + fn + 1e-15)
+...     f1        = 2 * precision * recall / (precision + recall + 1e-15)
+...     accuracy  = (tp + tn) / (tp + tn + fp + fn + 1e-15)
+...     return accuracy, precision, recall, f1
+...
+>>> y_pred_test, y_proba_test = predict_class(X_test_np, w_tr, b_tr, threshold=0.5)
+...
+... tp, tn, fp, fn = confusion_matrix_binary(y_test_np.astype(int), y_pred_test)
+... acc, prec, rec, f1 = precision_recall_f1(y_test_np.astype(int), y_pred_test)
+...
+... (tp, tn, fp, fn), (acc, prec, rec, f1)
+...
+((np.int64(198), np.int64(924), np.int64(109), np.int64(176)), (np.float64(0.7974413646055437), np.float64(0.6449511400651465), np.float64(0.5294117647058824), np.float64(0.5814977973568276)))
+>>>
+
+
+
+
+
+
+
+
+
+...         fpr = fp / (fp + tn + 1e-15)
+...
+...         tprs.append(tpr)
+...         fprs.append(fpr)
+...
+...     # сортуємо по FPR
+...     fprs = np.array(fprs)
+...     tprs = np.array(tprs)
+...     order = np.argsort(fprs)
+...
+...     return np.trapz(tprs[order], fprs[order])
+...
+>>> auc = roc_auc_score_manual(
+...     y_test_np.astype(int),
+...     y_proba_test
+... )
+...
+... auc
+...
+Traceback (most recent call last):
+  File "<python-input-38>", line 1, in <module>
+    auc = roc_auc_score_manual(
+        y_test_np.astype(int),
+        y_proba_test
+    )
+  File "<python-input-37>", line 21, in roc_auc_score_manual
+    return np.trapz(tprs[order], fprs[order])
+           ^^^^^^^^
+  File "/Users/oleg/Documents/PNU/5th term/TelcoCustomerChurn/.venv/lib/python3.14/site-packages/numpy/__init__.py", line 792, in __getattr__
+    raise AttributeError(f"module {__name__!r} has no attribute {attr!r}")
+AttributeError: module 'numpy' has no attribute 'trapz'. Did you mean: 'trace'?
+>>> return np.trapezoid(tprs[order], fprs[order])
+  File "<python-input-39>", line 1
+    return np.trapezoid(tprs[order], fprs[order])
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: 'return' outside function
+>>>
+
+
+
+
+
+
+
+
+...         tpr = tp / (tp + fn + 1e-15)   # recall
+...         fpr = fp / (fp + tn + 1e-15)
+...
+...         tprs.append(tpr)
+...         fprs.append(fpr)
+...
+...     fprs = np.array(fprs)
+...     tprs = np.array(tprs)
+...     order = np.argsort(fprs)
+...
+...     return np.trapezoid(tprs[order], fprs[order])
+...
+>>> auc = roc_auc_score_manual(
+...     y_test_np.astype(int),
+...     y_proba_test
+... )
+...
+... auc
+...
+np.float64(0.8325693297648198)
+>>>
+
+...     best_f1 = 0
+...
+...     for t in np.linspace(0.1, 0.9, 81):
+...         y_pred = (y_scores >= t).astype(int)
+...         _, _, _, f1 = precision_recall_f1(y_true, y_pred)
+...
+...         if f1 > best_f1:
+...             best_f1 = f1
+...             best_t = t
+...
+...     return best_t, best_f1
+...
+>>> best_t, best_f1 = find_best_threshold(
+...     y_test_np.astype(int),
+...     y_proba_test
+... )
+...
+... best_t, best_f1
+...
+(np.float64(0.42000000000000004), np.float64(0.6286438529784532))
+>>>
+
+
+
+
+
+
+
+
+
+
+...     "model_artifacts.npz",
+...     w=w_tr,
+...     b=b_tr,
+...     threshold=threshold
+... )
+...
+... # 4) збережемо список колонок
+... with open("columns.json", "w") as f:
+...     json.dump(feature_columns, f)
+...
+... print("Saved: model_artifacts.npz, columns.json"
+...
+  File "<python-input-44>", line 22
+    print("Saved: model_artifacts.npz, columns.json"
+         ^
+SyntaxError: '(' was never closed
+>>>
+
+
+
+
+
+
+
+
+
+
+...     "model_artifacts.npz",
+...     w=w_tr,
+...     b=b_tr,
+...     threshold=threshold
+... )
+...
+... # 4) збережемо список колонок
+... with open("columns.json", "w") as f:
+...     json.dump(feature_columns, f)
+...
+... print("Saved: model_artifacts.npz, columns.json")
+...
+Saved: model_artifacts.npz, columns.json
+>>> import joblib
+...
+... joblib.dump(scaler, "scaler.joblib")
+... print("Saved: scaler.joblib")
+...
+Saved: scaler.joblib
+>>>
+
